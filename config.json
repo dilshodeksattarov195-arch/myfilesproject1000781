@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggereerify",
+        "uuid": 819269,
+        "checksum": "vovo8c"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
